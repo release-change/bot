@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@release-change/config':
-        specifier: 0.5.2
-        version: 0.5.2
+        specifier: 0.5.3
+        version: 0.5.3
       '@release-change/get-packages':
         specifier: 0.5.3
         version: 0.5.3
@@ -240,6 +240,10 @@ packages:
     resolution: {integrity: sha512-9rK3dgs5lHNNiBOdPaeWOBtAtVQZSJk24/DXE2SKNO8OCrUEeAx+/CVDJeFINrpB6cTAmu9qxWIoA5rJI8TJ0w==}
     engines: {node: ^22.12.0 || ^24.0.0 || ^26.0.0, npm: '>=10.9.0', pnpm: '>=11.1.3', yarn: '>=4.10.3'}
 
+  '@release-change/config@0.5.3':
+    resolution: {integrity: sha512-J7hW3g03bwmEj1bSOrVSx/rTmcpbdTdx/wMtiVR2UtP3xLS8h1O1woXacYU5bIAS/Ubf9Fi3+jKv/iTlasM0Xw==}
+    engines: {node: ^22.12.0 || ^24.0.0 || ^26.0.0, npm: '>=10.9.0', pnpm: '>=11.1.3', yarn: '>=4.10.3'}
+
   '@release-change/get-packages@0.5.3':
     resolution: {integrity: sha512-874GL5P7l1+Msqc9aniL+eq1ouhT+lxa4Y13H2GCfL9OXalHmgWSDn6kbw5snKzOewQenlNgn/X1VJVtWZesdg==}
     engines: {node: ^22.12.0 || ^24.0.0 || ^26.0.0, npm: '>=10.9.0', pnpm: '>=11.1.3', yarn: '>=4.10.3'}
@@ -248,12 +252,20 @@ packages:
     resolution: {integrity: sha512-R4AxyhrX9u8KKXwPcJUbQmJJBuE/Tc8FjoSDrfcMnRIDcfeUIXehMvUUQi3Q9sk62yN2OXf/YjtIAE4/NFduVQ==}
     engines: {node: ^22.12.0 || ^24.0.0 || ^26.0.0, npm: '>=10.9.0', pnpm: '>=11.1.3', yarn: '>=4.10.3'}
 
+  '@release-change/logger@0.5.2':
+    resolution: {integrity: sha512-CjJaAqwziDnU2mEmLoHhLvozwwySjubDc+IwX34FECDhnDazKja5ZMt383oewxbFalnII97WUtvxvhYcnobFdQ==}
+    engines: {node: ^22.12.0 || ^24.0.0 || ^26.0.0, npm: '>=10.9.0', pnpm: '>=11.1.3', yarn: '>=4.10.3'}
+
   '@release-change/semver@0.3.2':
     resolution: {integrity: sha512-NMraa/p30s4KYQ876Z0uG+2nu/rFSWxhFSSWRwNm52C2wQGzCAYE8YCxaFXqylCQRckmyN1d4vspxFc8TMHCbA==}
     engines: {node: ^22.12.0 || ^24.0.0 || ^26.0.0, npm: '>=10.9.0', pnpm: '>=11.1.3', yarn: '>=4.10.3'}
 
   '@release-change/shared@0.5.1':
     resolution: {integrity: sha512-2WsWyYeSBGky0avaWphn4tghdgzYQoVLW2iDqzNozGhhyTu74V57PklWHzVIBKTYu7LIurbWVTjyHxTgvIYLSg==}
+    engines: {node: ^22.12.0 || ^24.0.0 || ^26.0.0, npm: '>=10.9.0', pnpm: '>=11.1.3', yarn: '>=4.10.3'}
+
+  '@release-change/shared@0.5.2':
+    resolution: {integrity: sha512-ZfAwT0T/MDlE5GX2D1B4LJ1hej9YUA6LvCQnDoOuxRBtgdE+dQsX7cStIqjEVBCevX7L8ndv3T2fqN4v7Fg8cA==}
     engines: {node: ^22.12.0 || ^24.0.0 || ^26.0.0, npm: '>=10.9.0', pnpm: '>=11.1.3', yarn: '>=4.10.3'}
 
   '@rolldown/binding-android-arm-eabi@1.2.19':
@@ -1191,6 +1203,11 @@ snapshots:
       '@release-change/logger': 0.5.1
       '@release-change/shared': 0.5.1
 
+  '@release-change/config@0.5.3':
+    dependencies:
+      '@release-change/logger': 0.5.2
+      '@release-change/shared': 0.5.2
+
   '@release-change/get-packages@0.5.3':
     dependencies:
       '@release-change/config': 0.5.2
@@ -1202,9 +1219,15 @@ snapshots:
     dependencies:
       '@release-change/shared': 0.5.1
 
+  '@release-change/logger@0.5.2':
+    dependencies:
+      '@release-change/shared': 0.5.2
+
   '@release-change/semver@0.3.2': {}
 
   '@release-change/shared@0.5.1': {}
+
+  '@release-change/shared@0.5.2': {}
 
   '@rolldown/binding-android-arm-eabi@1.2.19':
     optional: true
