@@ -15,8 +15,8 @@ importers:
         specifier: 0.5.4
         version: 0.5.4
       '@release-change/shared':
-        specifier: 0.5.1
-        version: 0.5.1
+        specifier: 0.5.2
+        version: 0.5.2
     devDependencies:
       '@biomejs/biome':
         specifier: 2.6.10
@@ -250,10 +250,6 @@ packages:
 
   '@release-change/semver@0.3.2':
     resolution: {integrity: sha512-NMraa/p30s4KYQ876Z0uG+2nu/rFSWxhFSSWRwNm52C2wQGzCAYE8YCxaFXqylCQRckmyN1d4vspxFc8TMHCbA==}
-    engines: {node: ^22.12.0 || ^24.0.0 || ^26.0.0, npm: '>=10.9.0', pnpm: '>=11.1.3', yarn: '>=4.10.3'}
-
-  '@release-change/shared@0.5.1':
-    resolution: {integrity: sha512-2WsWyYeSBGky0avaWphn4tghdgzYQoVLW2iDqzNozGhhyTu74V57PklWHzVIBKTYu7LIurbWVTjyHxTgvIYLSg==}
     engines: {node: ^22.12.0 || ^24.0.0 || ^26.0.0, npm: '>=10.9.0', pnpm: '>=11.1.3', yarn: '>=4.10.3'}
 
   '@release-change/shared@0.5.2':
@@ -1207,8 +1203,6 @@ snapshots:
       '@release-change/shared': 0.5.2
 
   '@release-change/semver@0.3.2': {}
-
-  '@release-change/shared@0.5.1': {}
 
   '@release-change/shared@0.5.2': {}
 
