@@ -4,9 +4,9 @@
     "config:recommended",
     "customManagers:dockerfileVersions",
     "docker:pinDigests",
-    "helpers:pinGitHubActionDigests"
+    "helpers:pinGitHubActionDigests",
+    ":disableDependencyDashboard"
   ],
-  "dependencyDashboard": false,
   "timezone": "Europe/Paris",
   "schedule": ["* 0-5 * * *"],
   "enabledManagers": ["custom.regex", "dockerfile", "github-actions", "npm"],
@@ -23,7 +23,7 @@
       "automerge": true
     },
     {
-      "matchPackageNames": ["node", "npm", "pnpm"],
+      "matchPackageNames": ["node", "npm", "pnpm", "yarn"],
       "matchManagers": ["github-actions", "npm"],
       "enabled": false
     }
