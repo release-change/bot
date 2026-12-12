@@ -52,7 +52,7 @@ Make sure:
         git clone git@github.com:YOUR_USERNAME/bot.git
 3.  go to the root of the repository and run:
 
-        cd @release-change/bot
+        cd bot
         pnpm install
 4.  run TypeScript and the test suites in watch mode:
 
