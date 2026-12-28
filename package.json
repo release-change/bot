@@ -54,7 +54,7 @@
   "dependencies": {
     "@release-change/config": "0.5.4",
     "@release-change/get-packages": "0.5.5",
-    "@release-change/shared": "0.5.2"
+    "@release-change/shared": "0.5.3"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.12",
