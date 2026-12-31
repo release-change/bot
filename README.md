@@ -22,4 +22,4 @@ Install the bot from the [GitHub Apps marketplace](https://github.com/apps/relea
 
 ## Copyright & licence
 
-© 2026 Victor Brito — Released under the [MIT licence](./LICENSE).
+© 2026-present Victor Brito — Released under the [MIT licence](./LICENSE).
